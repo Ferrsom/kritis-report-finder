@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Infrastructure News</title>
+  <id>https://news.example.org/</id>
+  <updated>2026-11-28T12:00:00Z</updated>
+  <entry>
+    <title>Ransomware attack disrupts water utility</title>
+    <link href="https://news.example.org/water-utility-ransomware"/>
+    <id>https://news.example.org/water-utility-ransomware</id>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <summary>A water utility switched to manual operation after a ransomware attack.</summary>
+  </entry>
+</feed>

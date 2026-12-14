@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Beispiel Security News</title>
+    <link>https://news.example.de/</link>
+    <description>Test feed (RSS 2.0)</description>
+    <item>
+      <title>Cyberangriff auf Stadtwerke Würzburg</title>
+      <link>https://news.example.de/artikel/stadtwerke-wuerzburg.html?utm_source=rss</link>
+      <description>&lt;p&gt;Die Stadtwerke meldeten einen &lt;b&gt;Hackerangriff&lt;/b&gt; auf ihre IT.&lt;/p&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 08:15:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Neue Firefox-Version</title>
+      <link>https://news.example.de/artikel/firefox.html</link>
+      <description>Mozilla hat Firefox 160 veröffentlicht.</description>
+      <pubDate>Tue, 03 Mar 2020 10:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Eintrag ohne Datum</title>
+      <link>https://news.example.de/artikel/ohne-datum.html</link>
+      <description>Kein Datum angegeben.</description>
+    </item>
+  </channel>
+</rss>

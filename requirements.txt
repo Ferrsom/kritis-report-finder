@@ -1,0 +1,8 @@
+requests==2.34.2
+feedparser==6.0.14
+trafilatura==2.4.0
+pypdfium2==5.15.2
+PyYAML==6.0.4
+nltk==3.10.4
+selenium==4.54.0
+pytest==9.2.0

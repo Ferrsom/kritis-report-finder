@@ -1,0 +1,184 @@
+sources:
+
+  - id: heise_security
+    name: heise Security
+    type: feed
+    url: https://www.heise.de/security/rss/news-atom.xml
+    language: de
+    group: specialist media
+
+  - id: golem_security
+    name: Golem Security
+    type: feed
+    url: https://rss.golem.de/rss.php?tp=sec&feed=RSS2.0
+    language: de
+    group: specialist media
+    note: articles often show a cookie-consent page; handled in stage 4
+
+  - id: security_insider
+    name: Security-Insider
+    type: feed
+    url: https://www.security-insider.de/rss/news.xml
+    language: de
+    group: specialist media
+
+  - id: borncity
+    name: Borns IT- und Windows-Blog
+    type: feed
+    url: https://www.borncity.com/blog/feed/
+    language: de
+    group: specialist media
+    note: reports German outages and attacks early (banks, ticket apps, municipalities)
+
+  - id: behoerden_spiegel
+    name: Behörden Spiegel
+    type: feed
+    url: https://www.behoerden-spiegel.de/feed/
+    language: de
+    group: specialist media (public administration)
+
+  - id: bsi_presse
+    name: BSI Pressemitteilungen
+    type: feed
+    url: https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Presse_Veranstaltungen.xml?nn=910128
+    language: de
+    group: authority / CERT
+
+  - id: tagesschau
+    name: tagesschau.de (alle Meldungen)
+    type: feed
+    url: https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml
+    language: de
+    group: general news
+    note: catches physical incidents that security media miss (cable theft, arson on power lines)
+
+  - id: zeit_digital
+    name: ZEIT ONLINE Digital
+    type: feed
+    url: https://newsfeed.zeit.de/digital/index
+    language: de
+    group: general news
+
+  - id: spiegel_netzwelt
+    name: SPIEGEL Netzwelt
+    type: feed
+    url: https://www.spiegel.de/netzwelt/index.rss
+    language: de
+    group: general news
+
+  - id: the_record
+    name: The Record (Recorded Future News)
+    type: feed
+    url: https://therecord.media/feed
+    language: en
+    group: specialist media
+    note: feed only holds the last ~5 articles; needs frequent runs
+
+  - id: bleepingcomputer
+    name: BleepingComputer
+    type: feed
+    url: https://www.bleepingcomputer.com/feed/
+    language: en
+    group: specialist media
+
+  - id: the_hacker_news
+    name: The Hacker News
+    type: feed
+    url: https://feeds.feedburner.com/TheHackersNews
+    language: en
+    group: specialist media
+
+  - id: securityweek
+    name: SecurityWeek
+    type: feed
+    url: https://www.securityweek.com/feed/
+    language: en
+    group: specialist media
+
+  - id: industrial_cyber
+    name: Industrial Cyber
+    type: feed
+    url: https://industrialcyber.co/feed/
+    language: en
+    group: specialist media (OT / critical infrastructure)
+    note: articles may need the browser (HTTP 403 in the 1 Dec review)
+
+  - id: dark_reading
+    name: Dark Reading
+    type: feed
+    url: https://www.darkreading.com/rss.xml
+    language: en
+    group: specialist media
+
+  - id: infosecurity_magazine
+    name: Infosecurity Magazine
+    type: feed
+    url: https://www.infosecurity-magazine.com/rss/news/
+    language: en
+    group: specialist media
+
+  - id: the_register_security
+    name: The Register – Security
+    type: feed
+    url: https://www.theregister.com/security/headlines.atom
+    language: en
+    group: specialist media
+
+  - id: cybersecurity_dive
+    name: Cybersecurity Dive
+    type: feed
+    url: https://www.cybersecuritydive.com/feeds/news/
+    language: en
+    group: specialist media
+
+  - id: krebsonsecurity
+    name: KrebsOnSecurity
+    type: feed
+    url: https://krebsonsecurity.com/feed/
+    language: en
+    group: specialist media
+
+  - id: databreaches_net
+    name: DataBreaches.net
+    type: feed
+    url: https://databreaches.net/feed/
+    language: en
+    group: specialist media (breaches)
+    note: many hospital, municipality and school breaches worldwide
+
+  - id: hipaa_journal
+    name: The HIPAA Journal
+    type: feed
+    url: https://www.hipaajournal.com/feed/
+    language: en
+    group: specialist media (health)
+
+  - id: ncsc_uk_news
+    name: NCSC (UK) news
+    type: feed
+    url: https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml
+    language: en
+    group: authority / CERT
+
+  - id: bbc_technology
+    name: BBC News – Technology
+    type: feed
+    url: https://feeds.bbci.co.uk/news/technology/rss.xml
+    language: en
+    group: general news
+
+  - id: csis_significant_incidents
+    name: CSIS Significant Cyber Incidents (timeline)
+    type: html
+    url: https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+    language: en
+    group: research / incident timeline
+    note: updated monthly; one long page with many incidents
+
+  - id: abw_report_2024_2025
+    name: ABW annual report 2024–2025 (English)
+    type: pdf
+    url: https://www.abw.gov.pl/download/24/4877/InternalSecurityAgencyABW2024-2025Selectedactvities.pdf
+    language: en
+    group: authority annual report
+    note: reference case A1 (Polish waterworks, pages 36–37)

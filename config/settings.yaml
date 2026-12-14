@@ -1,0 +1,27 @@
+run:
+  languages: [de, en]
+
+network:
+  timeout_seconds: 30
+  retries: 2
+  pause_per_host_seconds: 2
+  max_file_size_mb: 100
+  parallel_downloads: 5
+
+search:
+  mode: curated
+  result_pages_per_query: 10
+  max_queries_per_run:
+  pause_between_queries_seconds: 5
+  pause_between_pages_seconds: 3
+
+date_filter:
+  published_from:
+  published_until:
+
+paths:
+  database: data/findings.db
+  exports: exports/
+  logs: data/logs/
+  temp: data/tmp/
+  browser_profile: data/browser_profile/

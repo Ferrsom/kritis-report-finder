@@ -1,0 +1,272 @@
+en:
+  combinations:
+    critical infrastructure: [cyberattack, sabotage, ransomware attack, hacktivists, drone sightings]
+    critical national infrastructure: [cyber attack]
+    utility company: [cyberattack, ransomware]
+    power grid: [cyberattack, sabotage]
+    energy company: [cyberattack, ransomware, data breach]
+    power plant: [cyberattack, sabotage]
+    nuclear power plant: [cyberattack, drones]
+    substation: [attack, sabotage, shooting]
+    blackout: [cyberattack, sabotage, arson]
+    wind farm: [cyberattack]
+    offshore wind farm: [sabotage]
+    solar inverters: [hacked]
+    gas pipeline: [sabotage, cyberattack]
+    oil refinery: [cyberattack]
+    oil terminal: [cyberattack]
+    fuel pipeline: [ransomware]
+    district heating: [cyberattack]
+    water utility: [cyberattack, hacked, ransomware]
+    water company: [data breach]
+    water treatment plant: [hacked, cyberattack]
+    wastewater plant: [cyberattack, ransomware]
+    municipal water system: [cyberattack, hacktivists]
+    dam: [cyberattack, sabotage]
+    water supply: [sabotage]
+    food company: [cyberattack, ransomware]
+    supermarket chain: [cyberattack, ransomware]
+    grocery chain: [cyberattack]
+    meat processor: [ransomware]
+    dairy: [cyberattack]
+    cold storage: [cyberattack]
+    food distributor: [cyberattack]
+    agricultural cooperative: [ransomware]
+    brewery: [cyberattack]
+    waste management company: [cyberattack, ransomware]
+    recycling company: [ransomware]
+    waste collection: [cyberattack]
+    hospital: [cyberattack, ransomware, data breach, systems down, DDoS]
+    health system: [cyberattack]
+    pathology lab: [cyberattack, ransomware]
+    NHS: [cyberattack, ransomware]
+    ambulance service: [cyberattack]
+    pharmacy chain: [cyberattack, data breach]
+    pharmaceutical company: [cyberattack, espionage]
+    pharmaceutical wholesaler: [cyberattack]
+    blood service: [ransomware, cyberattack]
+    health insurer: [data breach, cyberattack]
+    patient data: [stolen, leaked]
+    social security agency: [data breach, cyberattack]
+    pension fund: [cyberattack, data breach]
+    health insurance fund: [cyberattack]
+    benefits system: [cyberattack, outage]
+    employment agency: [cyberattack, data breach]
+    bank: [cyberattack, DDoS, data breach]
+    central bank: [cyberattack, hacked]
+    stock exchange: [cyberattack, outage]
+    payment system: [cyberattack, outage]
+    payment processor: [data breach]
+    insurance company: [cyberattack, ransomware, data breach]
+    credit union: [ransomware]
+    cryptocurrency exchange: [hacked]
+    telecom operator: [cyberattack, data breach, outage, espionage]
+    mobile network: [cyberattack, outage]
+    cell tower: [arson, sabotage]
+    internet provider: [cyberattack, DDoS]
+    undersea cable: [sabotage, cut]
+    fiber optic cable: [sabotage]
+    data center: [cyberattack]
+    cloud provider: [cyberattack, outage]
+    managed service provider: [ransomware]
+    IT service provider: [cyberattack]
+    emergency number: [outage]
+    911 service: [outage]
+    airport: [cyberattack, ransomware, drone sightings, DDoS]
+    airline: [cyberattack, data breach]
+    air traffic control: [cyberattack, outage]
+    railway: [cyberattack, ransomware, sabotage, arson, cable theft]
+    public transit: [cyberattack, ransomware]
+    metro system: [cyberattack]
+    port operator: [cyberattack, ransomware]
+    shipping company: [cyberattack, ransomware]
+    logistics company: [ransomware]
+    postal service: [cyberattack]
+    satellite: [cyberattack, hacked, jamming]
+    satellite internet: [cyberattack, outage]
+    GPS: [jamming, spoofing]
+    space agency: [cyberattack, data breach]
+    city council: [cyberattack, ransomware]
+    municipality: [ransomware]
+    local government: [cyberattack]
+    government: [data breach]
+    government email: [hacked]
+    ministry: [cyberattack, hacked]
+    government websites: [DDoS]
+    parliament: [cyberattack]
+    police force: [data breach]
+    police department: [ransomware]
+    court system: [cyberattack]
+    election system: [cyberattack]
+    emergency services: [cyberattack]
+    military base: [drone sightings, sabotage]
+    broadcaster: [cyberattack, ransomware]
+    TV station: [hacked]
+    radio station: [hacked]
+    newspaper publisher: [ransomware, cyberattack]
+    museum: [ransomware]
+    public library: [ransomware]
+    national library: [cyberattack]
+    transmitter mast: [arson, sabotage]
+
+  reports:
+    - security service annual report sabotage critical infrastructure
+    - cyber threat report critical infrastructure incidents
+    - annual cyber threat report critical infrastructure
+    - NCSC annual review critical national infrastructure
+    - CISA year in review critical infrastructure
+    - ENISA threat landscape
+    - ENISA threat landscape health sector
+    - ENISA threat landscape transport sector
+    - ENISA telecom security incidents annual report
+    - Internet Organised Crime Threat Assessment
+    - OT cybersecurity year in review
+    - ICS cyber incidents report
+    - M-Trends report
+    - energy sector cyber incidents report
+    - water sector cyber incidents report
+    - healthcare ransomware attacks report
+    - financial sector cyber incidents report
+    - aviation cyber threat landscape report
+    - maritime cyber incidents report
+    - rail cybersecurity incidents report
+    - undersea cable incidents report
+    - hybrid threats sabotage Europe report
+    - cyber incident lessons learned critical infrastructure
+
+  extra:
+    - significant cyber incidents timeline
+    - pro-Russian hacktivists DDoS critical infrastructure
+    - took systems offline after cyberattack utility
+    - operating manually after cyberattack
+    - diverting ambulances cyberattack
+    - boil water notice cyberattack
+    - ransom demand cyberattack city services
+    - ransomware gang claims attack hospital
+    - '"material cybersecurity incident" 8-K utility'
+    - '(water OR wastewater) utility "cyber incident" statement'
+    - '"critical infrastructure" sabotage suspects arrested Europe'
+    - 'site:cisa.gov "critical infrastructure" incident'
+
+de:
+  combinations:
+    kritische Infrastruktur: [Cyberangriff, Sabotage, Anschlag]
+    KRITIS: [Cyberangriff]
+    Stadtwerke: [Cyberangriff, Hackerangriff, Ransomware]
+    Stromnetz: [Cyberangriff, Sabotage]
+    Energieversorger: [Cyberangriff, Hackerangriff, Datenleck]
+    Kraftwerk: [Cyberangriff, Sabotage, Drohnen]
+    Umspannwerk: [Brandanschlag, Sabotage]
+    Strommast: [Brandanschlag, Sabotage]
+    Stromausfall: [Brandanschlag, Sabotage, Cyberangriff]
+    Gasleitung: [Sabotage, Anschlag]
+    Windpark: [Cyberangriff]
+    Offshore-Windpark: [Sabotage]
+    Raffinerie: [Cyberangriff]
+    Tanklager: [Cyberangriff]
+    Fernwärme: [Cyberangriff]
+    Wasserversorger: [Cyberangriff, Hackerangriff]
+    Wasserwerk: [Cyberangriff, Hackerangriff, Sabotage]
+    Kläranlage: [Cyberangriff]
+    Trinkwasser: [Sabotage]
+    Wasserverband: [Ransomware, Cyberangriff]
+    Staudamm: [Hackerangriff, Sabotage]
+    Lebensmittelhersteller: [Cyberangriff, Ransomware]
+    Supermarktkette: [Cyberangriff]
+    Lebensmittelhändler: [Cyberangriff]
+    Molkerei: [Cyberangriff]
+    Brauerei: [Cyberangriff]
+    Abfallentsorger: [Cyberangriff]
+    Müllverbrennungsanlage: [Cyberangriff]
+    Entsorgungsunternehmen: [Ransomware]
+    Stadtreinigung: [Cyberangriff]
+    Krankenhaus: [Cyberangriff, Hackerangriff, Ransomware, Datenleck, IT-Ausfall]
+    Klinikum: [Cyberangriff, Hackerangriff]
+    Uniklinik: [Cyberangriff]
+    Labordienstleister: [Cyberangriff, Datenleck]
+    Rettungsdienst: [Cyberangriff]
+    Apotheken: [Cyberangriff]
+    Pharmaunternehmen: [Cyberangriff, Spionage]
+    Pharmagroßhändler: [Cyberangriff]
+    Arztpraxen: [Cyberangriff, Datenleck]
+    Telematikinfrastruktur: [Störung]
+    Blutspendedienst: [Cyberangriff]
+    Krankenkasse: [Cyberangriff, Datenleck]
+    Rentenversicherung: [Cyberangriff, Datenleck]
+    Arbeitsagentur: [Cyberangriff, Datenleck]
+    Jobcenter: [Cyberangriff]
+    Sozialamt: [Cyberangriff]
+    Berufsgenossenschaft: [Cyberangriff]
+    Bank: [Cyberangriff, DDoS, Datenleck]
+    Sparkasse: [Cyberangriff]
+    Versicherung: [Cyberangriff, Datenleck]
+    Zahlungsdienstleister: [Cyberangriff]
+    Kartenzahlung: [Störung]
+    Telekom: [Cyberangriff, Störung]
+    Mobilfunkanbieter: [Cyberangriff, Datenleck]
+    Mobilfunkmast: [Brandanschlag]
+    Internetanbieter: [Cyberangriff, DDoS]
+    Glasfaserkabel: [Sabotage, durchtrennt]
+    Seekabel: [Sabotage, beschädigt]
+    Rechenzentrum: [Cyberangriff]
+    IT-Dienstleister: [Cyberangriff, Ransomware]
+    kommunaler IT-Dienstleister: [Cyberangriff]
+    Notruf: [Störung]
+    Flughafen: [Cyberangriff, Drohnen, DDoS]
+    Flugsicherung: [Cyberangriff, Störung]
+    Fluggesellschaft: [Cyberangriff, Datenleck]
+    Bahn: [Sabotage, Cyberangriff, Brandanschlag, Kabeldiebstahl]
+    Deutsche Bahn: [Kabelbrand]
+    Stellwerk: [Sabotage, Brandanschlag]
+    Verkehrsbetriebe: [Cyberangriff]
+    ÖPNV: [Cyberangriff]
+    Hafen: [Cyberangriff]
+    Reederei: [Cyberangriff]
+    Logistikunternehmen: [Cyberangriff, Ransomware]
+    Satellit: [Cyberangriff, Jamming]
+    GPS: [Störung, Spoofing]
+    Raumfahrtagentur: [Cyberangriff, Datenleck]
+    Stadtverwaltung: [Cyberangriff, Hackerangriff, Ransomware]
+    Gemeindeverwaltung: [Cyberangriff]
+    Kreisverwaltung: [Cyberangriff, Hackerangriff]
+    Landkreis: [Cyberangriff]
+    Behörde: [Cyberangriff, Datenleck]
+    Ministerium: [Cyberangriff, Hackerangriff]
+    Bundestag: [Hackerangriff]
+    Landtag: [Cyberangriff]
+    Polizei: [Datenleck]
+    Bundeswehr: [Cyberangriff, Sabotage, Drohnen]
+    Behördenwebseiten: [DDoS]
+    Rundfunk: [Cyberangriff]
+    Fernsehsender: [Hackerangriff]
+    Radiosender: [Hackerangriff]
+    Zeitungsverlag: [Cyberangriff, Ransomware]
+    Medienhaus: [Cyberangriff]
+    Museum: [Cyberangriff]
+    Bibliothek: [Cyberangriff]
+    Sendemast: [Sabotage, Brandanschlag]
+
+  reports:
+    - BSI Lagebericht IT-Sicherheit
+    - Bundeslagebild Cybercrime
+    - Lagebild Cybercrime Landeskriminalamt
+    - Verfassungsschutzbericht Sabotage kritische Infrastruktur
+    - Lagebild kritische Infrastrukturen
+    - Lagebild hybride Bedrohungen
+    - Cybersicherheitsbericht kritische Infrastruktur
+    - Jahresbericht Landesamt für Sicherheit in der Informationstechnik
+    - NCSC Halbjahresbericht Cybervorfälle
+    - Cyberangriffe Krankenhäuser Bericht
+
+  extra:
+    - Notbetrieb nach Hackerangriff
+    - IT-Systeme heruntergefahren Cyberangriff Stadtwerke
+    - Notaufnahme abgemeldet Cyberangriff
+    - eingeschränkt erreichbar nach Cyberangriff
+    - Lösegeld gefordert Hackerangriff
+    - Katastrophenfall Cyberangriff Landkreis
+    - Bekennerschreiben Anschlag Stromversorgung
+    - prorussische Hacker DDoS Behörden
+    - Drohnen über kritischer Infrastruktur
+    - (Wasserwerk OR Kläranlage OR Wasserversorger) Cyberangriff
+    - 'site:bsi.bund.de Sicherheitsvorfall'

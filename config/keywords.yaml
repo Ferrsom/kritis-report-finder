@@ -1,0 +1,346 @@
+sectors:
+
+  energy:
+    label: Energie / Energy
+    de: [Energieversorger, Energieversorgung, Energieversorgungsunternehmen, Energiewirtschaft,
+         Energieinfrastruktur, Stromversorger, Stromversorgung, Stromnetz, Stromnetzbetreiber, Stromerzeugung,
+         Stromübertragung, Stromverteilung, Stromausfall, Übertragungsnetz, Übertragungsnetzbetreiber, Verteilnetz,
+         Verteilnetzbetreiber, Kraftwerk, Kraftwerksbetreiber, Kohlekraftwerk, Gaskraftwerk, Kernkraftwerk,
+         Atomkraftwerk, Wasserkraftwerk, Windpark, Offshore-Windpark, Windkraftanlage, Solarpark,
+         Photovoltaikanlage, Umspannwerk, Umspannanlage, Trafostation, Schaltanlage, Hochspannungsleitung,
+         Strommast, Leitwarte, Netzleitstelle, Gasversorger, Gasversorgung, Gasnetz, Gasnetzbetreiber, Gasleitung,
+         Gaspipeline, Erdgasleitung, Gasspeicher, Erdgasspeicher, LNG-Terminal, Flüssiggasterminal,
+         Verdichterstation, Raffinerie, Erdölraffinerie, Ölpipeline, Tanklager, Mineralöl, Kraftstoffversorgung,
+         Fernwärme, Fernwärmenetz, Fernwärmeversorger, Heizkraftwerk, Stadtwerke, Wasserstoffnetz,
+         Ladeinfrastruktur, Ladesäule, Smart Meter, intelligenter Stromzähler, Erdölpipeline, Pipelinebetreiber,
+         Energienetzbetreiber]
+    en: [energy utility, energy provider, energy supplier, energy company, energy sector, energy infrastructure,
+         energy supply, electric utility, electricity utility, power utility, power company, electricity supply,
+         electricity provider, electricity grid, power grid, electric grid, grid operator,
+         transmission system operator, distribution system operator, transmission network, distribution network,
+         power plant, power station, nuclear power plant, nuclear plant, coal plant, gas-fired power plant,
+         hydroelectric plant, hydropower plant, wind farm, offshore wind farm, wind turbine, solar farm, solar plant,
+         substation, electrical substation, transformer station, high-voltage line, power line, transmission line,
+         grid control centre, grid control center, gas utility, gas supply, gas grid, gas network, gas pipeline,
+         natural gas pipeline, gas storage, gas storage facility, LNG terminal, compressor station, oil refinery,
+         petroleum refinery, oil pipeline, fuel pipeline, pipeline operator, fuel depot, tank farm, oil terminal,
+         fuel supply, district heating, district heating network, combined heat and power, hydrogen network,
+         charging infrastructure, EV charging station, smart meter, power outage, blackout]
+    note: "Stromausfall / power outage / blackout are in this list AND in incidents.outage on purpose: on their own they already mean an energy incident."
+
+  water:
+    label: Wasser / Water
+    de: [Wasserversorger, Wasserversorgung, Wasserversorgungsunternehmen, Trinkwasser, Trinkwasserversorgung,
+         Trinkwasseraufbereitung, Trinkwassergewinnung, Wasserwerk, Wasserwerke, Wasseraufbereitung,
+         Wasseraufbereitungsanlage, Wasserbetrieb, Wasserbetriebe, Wasserverband, Zweckverband Wasser,
+         Wasserbehälter, Hochbehälter, Wasserturm, Wasserspeicher, Talsperre, Staudamm, Pumpwerk, Pumpstation,
+         Wassernetz, Wasserleitungsnetz, Abwasser, Abwasserentsorgung, Abwasserbeseitigung, Abwasserbehandlung,
+         Abwasserreinigung, Abwasserverband, Kläranlage, Klärwerk, Klärbecken, Kanalisation, Kanalnetz,
+         Stadtentwässerung, Entwässerungsbetrieb, Regenrückhaltebecken, Trinkwasserbrunnen]
+    en: [water utility, water company, water supplier, water supply, water system, water plant, water works,
+         waterworks, water treatment, water treatment plant, water treatment facility, drinking water,
+         drinking water supply, potable water, water distribution, water network, water main, water infrastructure,
+         water authority, water board, water district, municipal water, water tower, water reservoir, reservoir, dam,
+         pumping station, pump station, well field, wastewater, wastewater treatment, wastewater treatment plant,
+         wastewater utility, sewage, sewage treatment, sewage treatment plant, sewage plant, sewer system, sewerage,
+         stormwater, desalination plant]
+
+  food:
+    label: Ernährung / Food
+    de: [Lebensmittelversorgung, Nahrungsmittelversorgung, Lebensmittelhersteller, Lebensmittelproduktion,
+         Lebensmittelindustrie, Lebensmittelverarbeitung, Lebensmittelhandel, Lebensmitteleinzelhandel,
+         Lebensmittelgroßhandel, Lebensmittelkette, Lebensmittellogistik, Lebensmittellager, Supermarkt,
+         Supermarktkette, Discounter, Einzelhandelskette, Großmarkt, Zentrallager, Kühlhaus, Kühllager, Kühlkette,
+         Tiefkühllager, Kühlanlage, Molkerei, Schlachthof, Fleischverarbeitung, Großbäckerei, Getreidemühle,
+         Getreidelager, Getreidesilo, Agrargenossenschaft, Landwirtschaftsbetrieb, Futtermittelhersteller,
+         Getränkehersteller, Brauerei, Abfüllanlage]
+    en: [food supply, food supply chain, food manufacturer, food producer, food production, food processing,
+         food processing plant, food processor, food industry, food company, food retailer, food retail, grocery,
+         grocery chain, grocery store, supermarket, supermarket chain, food distribution, food distributor,
+         food wholesaler, food logistics, cold storage, cold store, cold chain, refrigerated warehouse,
+         refrigeration system, commercial refrigeration, dairy, dairy plant, meat processing, meat processor,
+         meatpacking, slaughterhouse, bakery chain, grain storage, grain silo, flour mill, agricultural cooperative,
+         beverage manufacturer, brewery, bottling plant]
+
+  health:
+    label: Gesundheit / Health
+    de: [Krankenhaus, Krankenhäuser, Klinik, Klinikum, Kliniken, Universitätsklinikum, Uniklinik, Kreiskrankenhaus,
+         Krankenhausbetreiber, Klinikverbund, Notaufnahme, Intensivstation, Rettungsdienst, Rettungsleitstelle,
+         Gesundheitswesen, Gesundheitsversorgung, Gesundheitssystem, Gesundheitsamt, Patientenversorgung,
+         Patientendaten, Gesundheitsdaten, Krankenhausinformationssystem, Arztpraxis, Praxisverwaltungssystem,
+         Pflegeheim, Pflegedienst, Großlabor, Laborbetreiber, Labordienstleister, Pathologie, Blutspendedienst,
+         Blutbank, Blutkonserve, Apotheke, Apothekenrechenzentrum, Pharmahersteller, Pharmaunternehmen,
+         Arzneimittelhersteller, Arzneimittelgroßhandel, Arzneimittelversorgung, Impfstoffhersteller,
+         Medizinproduktehersteller, Medizingerät, Telematikinfrastruktur, elektronische Patientenakte, E-Rezept,
+         Medizinlabor, Laborpraxis]
+    en: [hospital, hospital group, hospital system, hospital network, university hospital, medical center,
+         medical centre, health system, health service, healthcare, healthcare provider, healthcare system,
+         healthcare organisation, healthcare organization, health care provider, health authority, health insurer,
+         clinic, emergency department, emergency room, intensive care, intensive care unit, ambulance service,
+         emergency medical service, patient care, patient data, patient record, health data, health record,
+         electronic health record, medical record, general practitioner, GP practice, care home, nursing home,
+         medical laboratory, clinical laboratory, pathology lab, pathology laboratory, pathology service,
+         diagnostic laboratory, blood bank, blood service, blood supply, pharmacy, pharmacy chain,
+         pharmaceutical company, pharmaceutical manufacturer, drug manufacturer, pharmaceutical supply,
+         vaccine manufacturer, medical device, NHS, NHS trust, medical lab, clinical lab, diagnostic lab]
+
+  finance:
+    label: Finanz- und Versicherungswesen / Finance and insurance
+    de: [Bank, Banken, Kreditinstitut, Geldinstitut, Sparkasse, Volksbank, Genossenschaftsbank, Landesbank, Großbank,
+         Zentralbank, Bundesbank, Bankensektor, Finanzsektor, Finanzinstitut, Finanzdienstleister,
+         Finanzmarktinfrastruktur, Zahlungsdienstleister, Zahlungsverkehr, Kartenzahlung, Geldautomat, Bankautomat,
+         Onlinebanking, Kernbanksystem, Wertpapierbörse, Börse, Börsenbetreiber, Clearinghaus, Wertpapierhandel,
+         Handelsplatz, Versicherung, Versicherungsunternehmen, Versicherer, Rückversicherer, Krypto-Börse, Kryptobörse,
+         Bargeldversorgung, Geldtransport, Werttransport]
+    en: [bank, bank branch, banking sector, banking system, central bank, commercial bank, savings bank,
+         credit union, credit institution, financial institution, financial institutions, financial services,
+         financial sector, financial market infrastructure, payment system, payment service provider,
+         payment processor, card payment, card payments, cash machine, online banking, core banking system,
+         stock exchange, securities exchange, exchange operator, securities firm, brokerage, clearing house,
+         trading platform, trading venue, insurance company, insurer, reinsurer, cryptocurrency exchange,
+         crypto exchange, cash supply, cash-in-transit, banking services, banking app, banking network, ATM network,
+         ATM machine]
+
+  it_telecom:
+    label: Informationstechnik und Telekommunikation / IT and telecommunications
+    de: [Telekommunikation, Telekommunikationsanbieter, Telekommunikationsunternehmen, Telekommunikationsnetz,
+         Telekommunikationsinfrastruktur, Telekom, Mobilfunkanbieter, Mobilfunkbetreiber, Mobilfunknetz, Mobilfunkmast,
+         Festnetz, Telefonnetz, Notruf, Notrufnummer, Internetanbieter, Internetprovider, Internetknoten,
+         Glasfasernetz, Glasfaserkabel, Seekabel, Unterseekabel, Breitbandnetz, Rechenzentrum, Rechenzentren,
+         Rechenzentrumsbetreiber, Cloud-Anbieter, Cloud-Dienst, IT-Dienstleister, kommunaler IT-Dienstleister,
+         Managed-Service-Provider, Hosting-Anbieter, DNS-Dienst, Vertrauensdiensteanbieter, Zertifizierungsstelle]
+    en: [telecom, telecoms, telecommunications, telecommunications company, telecommunications operator,
+         telecommunications provider, telecommunications network, telecom operator, telecom provider, telecom network,
+         telco, mobile operator, mobile network operator, mobile network, cellular network, wireless carrier,
+         internet service provider, broadband provider, broadband network, fixed-line network, phone network,
+         emergency number, emergency call, 911 service, 112 service, internet exchange, internet exchange point,
+         fibre network, fiber network, fibre optic cable, fiber optic cable, undersea cable, subsea cable,
+         submarine cable, data centre, data center, data centre operator, data center operator, cloud provider,
+         cloud service provider, hosting provider, managed service provider, IT service provider, DNS provider,
+         certificate authority, trust service provider, satellite internet]
+
+  transport:
+    label: Transport und Verkehr / Transport
+    de: [Flughafen, Flughäfen, Flughafenbetreiber, Verkehrsflughafen, Fluggesellschaft, Airline, Luftverkehr,
+         Luftfahrt, Flugsicherung, Fluglotsen, Flugverkehrskontrolle, Check-in-System, Gepäckabfertigung, Flugbetrieb,
+         Bahn, Deutsche Bahn, Eisenbahn, Eisenbahnverkehrsunternehmen, Eisenbahninfrastruktur,
+         Eisenbahninfrastrukturunternehmen, Schienennetz, Schieneninfrastruktur, Bahnstrecke, Bahnhof, Hauptbahnhof,
+         Stellwerk, Zugsicherung, Oberleitung, Signalanlage, Zugverkehr, Bahnverkehr, Güterverkehr, Personenverkehr,
+         Nahverkehr, ÖPNV, Verkehrsbetrieb, Verkehrsverbund, S-Bahn, U-Bahn, Straßenbahn, Busbetrieb,
+         Fahrgastinformation, Hafen, Seehafen, Binnenhafen, Hafenbetreiber, Hafenbehörde, Containerterminal,
+         Umschlagterminal, Reederei, Schifffahrt, Binnenschifffahrt, Wasserstraße, Schleusenanlage, Lotsendienst,
+         Autobahn, Autobahngesellschaft, Verkehrsleitzentrale, Verkehrssteuerung, Tunnelleitzentrale,
+         Logistikunternehmen, Logistikdienstleister, Spedition, Paketdienst, Postdienst]
+    en: [airport, airport operator, airline, aviation, aviation sector, air traffic control, air traffic management,
+         air traffic operations, air navigation service, air navigation service provider, air traffic controller,
+         check-in system, baggage handling, flight operations, railway, railways, railroad, rail network,
+         rail operator, railway operator, railway undertaking, rail infrastructure, railway infrastructure,
+         railway line, rail line, railway station, train station, signalling system, signaling system, signal box,
+         interlocking, train operator, rail traffic, freight rail, passenger rail, public transport, public transit,
+         transit agency, transit authority, transit system, metro, metro system, underground railway, tram,
+         light rail, bus operator, bus network, passenger information system, seaport, port of, port operator,
+         port authority, container terminal, shipping company, shipping line, maritime, vessel traffic service,
+         inland waterway, canal lock, highway operator, motorway, road operator, traffic management,
+         traffic control centre, traffic control center, tunnel control centre, logistics company,
+         logistics provider, freight forwarder, parcel service, postal service, subway system, subway line,
+         subway station, subway operator]
+    note: "'metro' alone can be a name ('Operation Metro Surge'); kept for recall, watch in tests."
+
+  waste:
+    label: Siedlungsabfallentsorgung / Municipal waste
+    de: [Abfallentsorgung, Abfallwirtschaft, Abfallentsorger, Entsorgungsbetrieb, Entsorgungsunternehmen,
+         Siedlungsabfallentsorgung, Müllabfuhr, Müllentsorgung, Stadtreinigung, Abfallwirtschaftsbetrieb,
+         Zweckverband Abfallwirtschaft, Müllverbrennungsanlage, Müllheizkraftwerk, Abfallverbrennung, Deponie,
+         Mülldeponie, Sortieranlage, Recyclinghof, Recyclingunternehmen, Wertstoffhof, Umladestation, Kompostwerk,
+         Biogasanlage, Abfallbehandlungsanlage]
+    en: [waste management, waste management company, waste disposal, waste collection, refuse collection,
+         municipal waste, municipal waste management, solid waste, sanitation department, waste incineration plant,
+         waste-to-energy plant, incinerator, landfill, landfill site, recycling centre, recycling center,
+         recycling company, recycling facility, sorting facility, materials recovery facility, transfer station,
+         composting facility, biogas plant]
+
+  space:
+    label: Weltraum / Space
+    de: [Satellit, Satelliten, Satellitenbetreiber, Satellitenkommunikation, Satellitennavigation, Satelliteninternet,
+         Bodenstation, Bodensegment, Raumfahrt, Raumfahrtagentur, Raumfahrtunternehmen, Weltraumagentur,
+         Satellitenkontrollzentrum, Erdbeobachtung, Navigationssatellit, Trägerrakete, Weltraumbahnhof]
+    en: [satellite, satellite operator, satellite communication, satellite communications, satellite navigation,
+         satellite network, satellite link, satellite internet, ground station, ground segment, space agency,
+         space sector, space industry, spacecraft, satellite control centre, satellite control center,
+         earth observation, GNSS, launch vehicle, spaceport, GPS signal, GPS navigation, GPS service, GPS system]
+
+  government:
+    label: Staat und Verwaltung / Government and public administration
+    de: [Behörde, Behörden, Bundesregierung, Bundesverwaltung, Landesverwaltung, Kommunalverwaltung, Stadtverwaltung, Kreisverwaltung,
+         Gemeindeverwaltung, Senatsverwaltung, öffentliche Verwaltung, Bundesbehörde, Landesbehörde,
+         Kommunalbehörde, Bundesministerium, Ministerium, Landesministerium, Landratsamt, Rathaus, Bürgeramt,
+         Bürgerbüro, Standesamt, Einwohnermeldeamt, Meldebehörde, Ausländerbehörde, Jobcenter, Finanzamt,
+         Polizeibehörde, Polizeipräsidium, Polizeisystem, Leitstelle, Katastrophenschutz, Bevölkerungsschutz,
+         Bundeswehr, Parlament, Bundestag, Landtag, Verwaltungsnetz, Regierungsnetz, Bürgerportal,
+         Verwaltungsportal, kommunales Rechenzentrum, Bürgerdaten, Warnsystem, Sirenennetz, Behördennetz,
+         Behördenportal, NATO, Regierungsserver, Regierungswebseite, Regierungsportal]
+    en: [government, federal government, state government, local government, local authority, local council, city council,
+         county council, municipality, municipal government, city government, city hall, town hall,
+         public administration, ministry, government department, government network, government system,
+         government website, government portal, citizen portal, public service, public services, police department,
+         police force, police network, court system, civil protection, civil defence, civil defense, armed forces,
+         parliament, tax office, tax authority, registry office, election system, voting system,
+         electoral commission, public warning system, government email, government server, government computer,
+         government data, agency network, military network, military system, military base, defence ministry,
+         defense ministry, ministry of defence, ministry of defense, NATO, federal court, White House network,
+         White House email, White House system]
+    note: "Only words that name the victim. Generic 'government agency', 'federal agency', 'public sector', 'military', 'Landesregierung', bare 'White House' were removed on 2 Dec: in security news they mostly name who warns or reports ('CISA, a federal agency, warned ...'). 'government', 'Behörde(n)' and 'Bundesregierung' stay on purpose (Vladislav, 2 Dec): broad, for recall. 'Verwaltung' / 'Regierung' alone matched 'Verwaltungsrat' through the prefix rule."
+
+  social_security:
+    label: Soziale Sicherung / Social security
+    de: [Sozialversicherung, Sozialversicherungsträger, Rentenversicherung, Deutsche Rentenversicherung, Krankenkasse,
+         Krankenkassen, gesetzliche Krankenversicherung, Pflegekasse, Pflegeversicherung, Unfallversicherung,
+         Berufsgenossenschaft, Bundesagentur für Arbeit, Arbeitsagentur, Sozialamt, Sozialbehörde, Sozialleistung,
+         Sozialleistungen, Rentenzahlung, Grundsicherung, Bürgergeld, Kindergeld, Elterngeld, Familienkasse,
+         Versichertendaten, Sozialdaten, Sozialversicherungsnummer]
+    en: [social security, social security administration, social security agency, social insurance,
+         social insurance agency, pension fund, pension insurance, pension provider, pension scheme,
+         health insurance fund, sickness fund, unemployment insurance, unemployment benefit, employment agency,
+         job centre, job center, welfare agency, welfare office, welfare system, social services, benefits system,
+         benefit payment, benefit payments, child benefit, social benefit, pension department, Department for Work and Pensions]
+    note: "In US texts 'social security number' is an ID number in many data-breach stories; it's kept for recall but not added separately."
+
+  media_culture:
+    label: Medien und Kultur / Media and culture
+    de: [Rundfunk, Rundfunkanstalt, öffentlich-rechtlicher Rundfunk, Fernsehsender, Radiosender, Sendeanlage,
+         Sendemast, Sendernetz, Zeitungsverlag, Medienhaus, Medienunternehmen, Nachrichtenredaktion, Druckerei,
+         Mediathek, Museum, Museen, Nationalbibliothek, Staatsarchiv, Landesarchiv, Kulturerbe, Kulturgut, Theater,
+         Oper, Stadtbibliothek, Universitätsbibliothek, Landesbibliothek, Bundesarchiv, Stadtarchiv]
+    en: [broadcaster, public broadcaster, television station, TV station, TV channel, radio station,
+         broadcast network, broadcast transmitter, publishing house, newspaper publisher, media company, newsroom,
+         printing plant, museum, national library, national archive, state archive, cultural heritage,
+         cultural institution, theatre, theater, opera house, public library, city library, university library,
+         national archives, state archives, broadcasting corporation, broadcasting company, transmitter site,
+         transmitter mast]
+    note: "Removed because they mean something else in IT news: 'library' / 'Bibliothek' (software libraries), 'archive' / 'Archiv' (ZIP archives), 'Redaktion' / 'Verlag' (the reporting newsroom itself), 'news agency' / 'Nachrichtenagentur' (source citations: 'wie die Nachrichtenagentur dpa berichtet'), 'broadcasting', 'transmitter', 'reporting', bare 'Sender'; 'newspaper' / 'Zeitung' because articles constantly cite newspapers."
+
+  general:
+    label: KRITIS allgemein / Critical infrastructure (general)
+    de: [KRITIS, kritische Infrastruktur, kritische Infrastrukturen, kritische Anlage, kritische Anlagen,
+         Betreiber kritischer Anlagen, KRITIS-Betreiber, Daseinsvorsorge, Versorgungsinfrastruktur, Infrastrukturbetreiber]
+    en: [critical infrastructure, critical national infrastructure, critical infrastructure operator, essential services,
+         operator of essential services, essential entity, essential entities, critical entity, critical entities,
+         lifeline infrastructure, public utility, public utilities, utility company]
+
+incidents:
+
+  cyber:
+    de: [Cyberangriff, Cyber-Angriff, Cyberattacke, Cyber-Attacke, Cybervorfall, Cyber-Vorfall, Hackerangriff, Hackerattacke, Hacker,
+         gehackt, Hack, IT-Angriff, Angriff auf, angegriffen, Ransomware, Ransomware-Angriff, Erpressungstrojaner,
+         Verschlüsselungstrojaner, Erpressersoftware, Erpressungssoftware, Lösegeld, Lösegeldforderung, Erpressung,
+         Schadsoftware, Schadprogramm, Malware, Trojaner, Wiper, Computervirus, DDoS, DDoS-Angriff,
+         Überlastungsangriff, Denial-of-Service, Datenabfluss, Datenleck, Daten-Leck, Datendiebstahl,
+         Daten-Diebstahl, Datenklau, Daten-Klau, Datenpanne, Daten-Panne, Datenschutzvorfall, Datenschutz-Vorfall,
+         gestohlene Daten, abgeflossene Daten, Daten erbeutet, erbeutete Daten,
+         Daten wurden erbeutet, Daten veröffentlicht, Darknet, unbefugter Zugriff, unberechtigter Zugriff,
+         unbefugter Zugang, Einbruch in IT-Systeme, eingedrungen, kompromittiert, Kompromittierung,
+         Systemkompromittierung, Sicherheitsvorfall, IT-Sicherheitsvorfall, Phishing-Angriff, Phishing-Kampagne,
+         Cyberspionage, Cyber-Spionage, Spionageangriff, Defacement, Daten gestohlen, Daten abgeflossen, Daten sind abgeflossen,
+         Daten abgegriffen, abgegriffene Daten, Daten geleakt, geleakte Daten, im Darknet veröffentlicht,
+         Zugriff durch Unbefugte, unbefugt zugegriffen, Zugriff verschafft, Zugang verschafft,
+         verschafften sich Zugriff, verschafften sich Zugang, in IT-Systeme eingedrungen, ins Netzwerk eingedrungen,
+         in das Netzwerk eingedrungen, drangen in, Systeme verschlüsselt, Server verschlüsselt, Daten verschlüsselt,
+         verschlüsselte Systeme, Lösegeld gefordert, WannaCry, NotPetya, Industroyer, Industroyer2, Triton, Trisis,
+         BlackEnergy, FrostyGoop, PIPEDREAM, Stuxnet, AcidRain]
+    en: [cyberattack, cyber attack, cyber incident, cyber intrusion, cyber breach, cyber espionage, hack, hacked,
+         hacker, hacking, hackers accessed, hackers gained access, attackers gained access, attack on, was attacked,
+         were attacked, ransomware, ransomware attack, ransomware gang, ransom, ransom demand, extortion, malware,
+         malware attack, malware infection, wiper, wiper malware, trojan, computer virus, DDoS, DDoS attack,
+         distributed denial of service, denial of service, data breach, security breach, data leak, leaked data,
+         data theft, stolen data, data stolen, data exfiltration, exfiltrated, personal data exposed, customer data,
+         customer information, unauthorized access, unauthorised access, unauthorized third party,
+         unauthorised third party, intrusion, network intrusion, breach, breached, compromised, compromises,
+         compromise of, system compromise, security incident, IT security incident, phishing attack, phishing campaign,
+         spear phishing, defaced, defacement, encrypted by, encrypted systems, systems were encrypted, dark web,
+         leak site, WannaCry, NotPetya, Industroyer, Industroyer2, Triton, Trisis, BlackEnergy, FrostyGoop, PIPEDREAM,
+         Stuxnet, AcidRain]
+    note: "Broad on purpose (recall): 'Angriff auf', 'attack on', 'breach', 'compromised' catch reports that don't use the usual words. 'Sicherheitslücke' / 'vulnerability' alone are NOT incidents (see exploitation)."
+
+  physical:
+    de: [Sabotage, Sabotageakt, sabotiert, Saboteur, Anschlag, Brandanschlag, Sprengstoffanschlag,
+         Sprengstoff-Anschlag, Terroranschlag,
+         Bombenanschlag, Brandstiftung, Explosion, Sprengung, physischer Angriff, Vandalismus,
+         mutwillige Beschädigung, Kabelschaden, Kabelbrand, Kabel durchtrennt, durchtrennte Kabel,
+         Kabel wurden durchtrennt, Kabeldiebstahl, Kupferdiebstahl, Metalldiebstahl, Drohnenangriff,
+         Drohnen-Angriff, Drohnenüberflug, Drohnen-Überflug, Drohnensichtung, Drohnen-Sichtung, Beschuss, Schüsse, Raketenangriff, Luftangriff, Kabel beschädigt,
+         beschädigte Kabel, in Brand gesetzt, Feuer gelegt, Brand gelegt, Anschlag auf, Einbrecher, eingebrochen,
+         Einbruchdiebstahl]
+    en: [sabotage, sabotaged, saboteur, act of sabotage, physical attack, arson, arson attack, fire was set,
+         bombing, bomb threat, explosion, explosive device, terrorist attack, terror attack, vandalism, vandalised,
+         vandalized, cable cut, cut cables, cables were cut, severed cable, cable damage, damaged cable,
+         cable theft, copper theft, metal theft, break-in, broke into, drone attack, drone incursion,
+         drone sighting, drone sightings, shooting, gunfire, shot at, missile strike, missile attack, airstrike,
+         air strike, car bomb, bomb attack, bomb blast]
+
+  outage:
+    de: [Ausfall, Totalausfall, Teilausfall, Stromausfall, Blackout, Netzausfall, Systemausfall, IT-Ausfall,
+         Serverausfall, Störung, Betriebsstörung, Netzstörung, Großstörung, IT-Störung, Versorgungsunterbrechung,
+         Versorgungsausfall, Versorgungsengpass, Betriebsunterbrechung, Produktionsausfall, Produktionsstopp,
+         lahmgelegt, außer Betrieb, heruntergefahren, vom Netz genommen, Notbetrieb, Notfallbetrieb, Handbetrieb,
+         manueller Betrieb, Notstromversorgung, Abkochgebot, Flugausfall, Zugausfall, Behandlungen verschoben,
+         Operationen verschoben, Notaufnahme abgemeldet, Operationen abgesagt, Behandlungen abgesagt,
+         verschobene Operationen, Operationen mussten verschoben, von der Notfallversorgung abgemeldet,
+         Notaufnahme geschlossen, Rettungswagen umgeleitet, Systeme vom Netz, vom Netz getrennt,
+         auf Papier umgestellt, mit Stift und Papier, offline genommen, ging offline]
+    en: [outage, power outage, blackout, service outage, IT outage, system outage, network outage, internet outage,
+         disruption, disrupted, service disruption, operational disruption, major disruption, supply disruption,
+         supply interruption, interruption, downtime, shut down, taken offline, went offline, knocked offline,
+         out of service, system failure, systems failure, crippled, paralysed, paralyzed, halted,
+         suspended operations, emergency operation, emergency operations, manual operation, manual mode,
+         manual procedures, went manual, boil water advisory, boil water notice, flights cancelled,
+         flights canceled, flight cancellations, flights delayed, trains cancelled, cancelled appointments,
+         cancelled operations, diverted ambulances, ambulances diverted, postponed surgeries, postponed operations,
+         shut down systems, shut down its systems, systems were shut down, forced to shut down]
+    note: "'Ausfall' / 'outage' alone also appear in planned maintenance notes; kept for recall."
+
+  exploitation:
+    de: [aktiv ausgenutzt, aktive Ausnutzung, ausgenutzte Schwachstelle, ausgenutzte Sicherheitslücke, wird ausgenutzt,
+         werden ausgenutzt, bereits ausgenutzt, in freier Wildbahn ausgenutzt, Zero-Day-Angriff, Zero-Day-Exploit,
+         Schwachstelle ausgenutzt, Sicherheitslücke ausgenutzt, Lücke ausgenutzt, Schwachstelle wird ausgenutzt,
+         ausgenutzt worden]
+    en: [actively exploited, active exploitation, exploited in the wild, in-the-wild exploitation,
+         under active exploitation, exploited vulnerability, known exploited vulnerability, being exploited,
+         was exploited, were exploited, zero-day attack, zero-day exploit, exploitation of]
+
+  actor:
+    de: [APT28, Fancy Bear, Forest Blizzard, Sofacy, APT29, Cozy Bear, Midnight Blizzard, Sandworm, Seashell Blizzard,
+         Voodoo Bear, ELECTRUM, UNC1151, Ghostwriter, Turla, Gamaredon, Volt Typhoon, Salt Typhoon, Flax Typhoon,
+         APT41, Lazarus Group, Kimsuky, APT33, APT35, CyberAv3ngers, XENOTIME, NoName057(16), Killnet, Anonymous Sudan,
+         Cyber Army of Russia Reborn, Z-Pentest, LockBit, BlackCat, ALPHV, Cl0p, Rhysida, Akira, Black Basta, Qilin,
+         RansomHub, Scattered Spider]
+    en: [APT28, Fancy Bear, Forest Blizzard, Sofacy, APT29, Cozy Bear, Midnight Blizzard, Sandworm, Seashell Blizzard,
+         Voodoo Bear, ELECTRUM, UNC1151, Ghostwriter, Turla, Gamaredon, Volt Typhoon, Salt Typhoon, Flax Typhoon,
+         APT41, Lazarus Group, Kimsuky, APT33, APT35, CyberAv3ngers, XENOTIME, NoName057(16), Killnet, Anonymous Sudan,
+         Cyber Army of Russia Reborn, Z-Pentest, LockBit, BlackCat, ALPHV, Cl0p, Rhysida, Akira, Black Basta, Qilin,
+         RansomHub, Scattered Spider]
+    note: "Same names in both languages. Names change (e.g. Fancy Bear = Forest Blizzard); update by hand. Ambiguous gang names such as 'Play' or 'Medusa' are left out."
+
+context:
+  technical:
+    de: [Leittechnik, Leitsystem, Prozessleittechnik, Steuerungssystem, industrielle Steuerungssysteme,
+         Industriesteuerung, Fernwirktechnik, SPS, ICS, SCADA, OT, Betriebstechnik, Lieferkette]
+    en: [ICS, SCADA, PLC, HMI, DCS, OT, operational technology, industrial control system, control system,
+         programmable logic controller, supply chain]
+  actor_types:
+    de: [staatlich gesponsert, staatsnah, Nationalstaat, Hacktivisten, hacktivistisch, Cyberkriminelle,
+         organisierte Kriminalität, Innentäter, Insider-Bedrohung, Hackergruppe, Advanced Persistent Threat,
+         prorussische Hacker]
+    en: [state-sponsored, state-backed, nation-state, hacktivist, hacktivists, cybercriminal, cybercriminals,
+         organized crime, insider threat, advanced persistent threat, threat actor, pro-Russian hackers]
+  methods:
+    de: [Phishing, Spear-Phishing, QR-Phishing, Social Engineering, Lieferkettenangriff, Supply-Chain-Angriff,
+         gestohlene Zugangsdaten, kompromittierte Zugangsdaten, Fehlkonfiguration, ungesichertes Management-Panel,
+         unbefugter Fernzugriff, Fernwartungszugang, Netzwerkeinbruch, Standardpasswort, VPN-Zugang]
+    en: [phishing, spear phishing, social engineering, supply chain attack, stolen credentials,
+         compromised credentials, misconfiguration, unsecured management panel, unauthorized remote access,
+         remote access, network intrusion, default password, VPN access, exposed to the internet]
+  motives:
+    de: [Spionage, Cyberspionage, Erpressung, finanzieller Gewinn, Destabilisierung, politisch motiviert,
+         ideologisch motiviert, hybride Kriegsführung, hybride Bedrohung, Störung staatlicher Funktionen, Vergeltung]
+    en: [espionage, cyber espionage, extortion, financial gain, destabilization, destabilisation,
+         politically motivated, ideologically motivated, hybrid warfare, hybrid threat, retaliation]
